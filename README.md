@@ -2,7 +2,7 @@
 
 **` DevOps Engineer`**
 
-Me chamo José Vitor, tenho 20 anos sou natural de São José dos Pinhais cidade metropolitana de Curitiba. Atualmente curso Análise e Desenvolvimento de Sistemas na faculdade de tecnologia senac em São José dos Pinhais. Sou um profissional DevOps em desenvolvimento, com foco em automação de processos, CI/CD e infraestrutura como código. Para me desenvolver sigo praticando ferramentas como Git, GitHub actions, Docker, Terraform, sistema linux e AWS, aplicando em projetos próprios e publicos criando soluções escaláveis e eficientes. Aqui compartilho minha evolução!
+Me chamo José Vitor, tenho 21 anos sou natural de São José dos Pinhais cidade metropolitana de Curitiba. Atualmente curso Análise e Desenvolvimento de Sistemas na faculdade de tecnologia senac em São José dos Pinhais. Sou um profissional DevOps em desenvolvimento, com foco em automação de processos, CI/CD e infraestrutura como código. Para me desenvolver sigo praticando ferramentas como Git, GitHub actions, Docker, Terraform, sistema linux e AWS, aplicando em projetos próprios e publicos criando soluções escaláveis e eficientes. Aqui compartilho minha evolução!
 
 ### 🧑‍💻 Tecnologias que eu uso
 
